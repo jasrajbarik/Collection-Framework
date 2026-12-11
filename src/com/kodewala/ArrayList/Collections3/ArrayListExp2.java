@@ -1,4 +1,4 @@
-package com.kodewala.Collections3;
+package com.kodewala.ArrayList.Collections3;
 
 import java.util.ArrayList;
 

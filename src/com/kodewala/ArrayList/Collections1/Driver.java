@@ -1,4 +1,4 @@
-package com.kodewala.Collections1;
+package com.kodewala.ArrayList.Collections1;
 
 public class Driver {
     public static void main(String[] args) {
