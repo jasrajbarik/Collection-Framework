@@ -21,6 +21,6 @@ public class Customer {
 
     @Override
     public int hashCode(){
-        return 15256643; //here, we are achieving hash collision
+        return 15256643; //here, we are achieving hash collision to understand treeify
     }
 }

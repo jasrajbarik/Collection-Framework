@@ -118,10 +118,7 @@ Here, ArrayList can dynamically increase its capacity as more elements are added
 
 ---
 
-## 4. Conclusion
+Original hashCode() = h
+Spread Hash =( h ^ (h>>> 16) )
+Bucket Index = spreadHash & (N-1)
 
-The Java Collection Framework makes it easier to store and manipulate groups of objects.
-
-Unlike arrays, which have a fixed size, commonly used collection implementations such as ArrayList and HashSet can grow and shrink dynamically.
-
-It provides different data structures such as List, Set, Queue and Map, allowing developers to choose an appropriate structure depending on their requirements.
